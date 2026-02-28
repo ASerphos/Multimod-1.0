@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle:*)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(chmod +x:*)",
+      "Bash(./gradlew dependencies:*)",
+      "Bash(echo JAVA_HOME: $JAVA_HOME:*)",
+      "Bash(cmd:*)",
+      "Bash(JAVA_HOME=\"C:/Users/tserp/AppData/Local/Programs/Eclipse Adoptium/jdk-21.0.7.6-hotspot\" java:*)",
+      "Bash(jar tf:*)",
+      "Bash(java:*)",
+      "Bash(./gradlew:*)"
+    ]
+  }
+}
